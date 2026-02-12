@@ -1,0 +1,23 @@
+# 通用忽略
+.DS_Store
+.idea/
+.vscode/
+*.log
+temp/
+
+# 前端忽略（Vue/React/Angular）
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/package-lock.json  # 可选，若团队统一版本可保留
+frontend/yarn.lock
+
+# 后端忽略（SpringBoot/Node.js/Java）
+backend/node_modules/      # Node.js 后端
+backend/target/            # Java/SpringBoot
+backend/.env               # 环境变量
+backend/logs/
+backend/tmp/
+backend/*.jar
